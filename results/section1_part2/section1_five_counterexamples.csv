@@ -1,0 +1,6 @@
+no,claim_tested,users,data,evidence
+1,Nearly equal averages mean similar preferences,2556 and 4028,all ratings,means 3.49 and 3.50; Pearson -0.641 on 14 common items
+2,Cosine 1.0 means the two users agree,88 and 5334,80% training,cosine 1.0000; item 908: 5 vs 1; item 1961: 5 vs 1
+3,High cosine comes with high Jaccard,2051 and 3754,80% training,cosine 1.0000; Jaccard 0.0045; 2 common of 199 and 245 rated items
+4,The neighbour with more common items agrees more,target 1141; neighbours 574 and 2744,80% training,3 items: mean difference 0.00; 30 items: mean difference 2.63
+5,Each added common item increases cosine,88 and 1285,80% training,"cosine 1.0000 with 1 item, 0.9445 with 42; 20 of 41 additions lowered it"

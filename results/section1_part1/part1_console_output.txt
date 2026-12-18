@@ -1,0 +1,202 @@
+Rows: 1000209
+Missing values: 0
+Ratings outside 1-5: 0
+Duplicate user-item pairs: 0
+                               check  count
+0               exact duplicate rows      0
+1       duplicate user-item ID pairs      0
+2      non-positive user or item IDs      0
+3  item IDs not listed in movies.csv      0
+4            non-positive timestamps      0
+5   duplicate item IDs in movies.csv      0
+6    titles stored under 2+ item IDs      0
+7        movies listed in movies.csv   3883
+8      listed movies with no ratings    177
+9     titles with damaged characters     50
+Shape: (6040, 3706) | stored ratings: 1000209
+Dense 64-bit matrix: 170.78 MiB
+Sparse (CSR) matrix: 11.47 MiB
+   user_id  num_ratings  avg_rating
+0        1           53        4.19
+1        2          129        3.71
+2        3           51        3.90
+3        4           21        4.19
+4        5          198        3.15
+   item_id  num_ratings  avg_rating
+0        1         2077        4.15
+1        2          701        3.20
+2        3          478        3.02
+3        4          170        2.73
+4        5          296        3.01
+   rating   count  percentage
+0       1   56174        5.62
+1       2  107557       10.75
+2       3  261197       26.11
+3       4  348971       34.89
+4       5  226310       22.63
+Global mean rating: 3.58
+Median rating: 4
+       ratings_per_user  user_average  ratings_per_item  item_average
+count           6040.00       6040.00           3706.00       3706.00
+mean             165.60          3.70            269.89          3.24
+std              192.75          0.43            384.05          0.67
+min               20.00          1.02              1.00          1.00
+25%               44.00          3.44             33.00          2.82
+50%               96.00          3.74            123.50          3.33
+75%              208.00          4.00            350.00          3.74
+max             2314.00          4.96           3428.00          5.00
+Items with exactly 1 rating: 114
+Items with fewer than 10 ratings: 446
+Averages of single-rating items: 1.00 to 5.00
+m = 6040, n = 3706, N_r = 1000209, m x n = 22384240
+Density  = 4.4684%
+Sparsity = 95.5316%
+Sum      = 100.0%
+Most frequent rating: 4
+J-shaped criterion met: False
+U-shaped criterion met: False
+Skewness: -0.5536
+Ratings 1-2: 16.37% | Ratings 4-5: 57.52%
+Classification: Another shape
+Top 10% = 371 items
+Their ratings: 444,634 of 1,000,209 = 44.45%
+Cut-off: 730 ratings
+Including ties: 371 items = 44.45%
+   item_id  num_ratings  avg_rating
+0     2858         3428        4.32
+1      260         2991        4.45
+2     1196         2990        4.29
+3     1210         2883        4.02
+4      480         2672        3.76
+5     2028         2653        4.34
+6      589         2649        4.06
+7     2571         2590        4.32
+8     1270         2583        3.99
+9      593         2578        4.35
+Mean rating, top 10% items: 3.85
+Mean rating, other items:   3.37
+Share of ratings held by the least-rated 50% of items: 7.63%
+Mean of user averages: 3.7027
+SD of user averages:   0.4296
+Strict:   average < 3.4879
+Moderate: 3.4879 <= average <= 3.9175
+Generous: average > 3.9175
+category              Strict   Moderate   Generous
+users                1691.00    2395.00    1954.00
+mean_user_average       3.17       3.71       4.15
+mean_ratings          228.31     163.37     114.06
+median_ratings        137.00      99.00      71.00
+min_ratings            20.00      20.00      20.00
+max_ratings          1595.00    2314.00    1743.00
+total_ratings      386078.00  391264.00  222867.00
+user_pct               28.00      39.65      32.35
+rating_pct             38.60      39.12      22.28
+      k  Strict_pct  Moderate_pct  Generous_pct
+0  0.25       36.89         20.58         42.53
+1  0.50       28.00         39.65         32.35
+2  1.00       14.49         70.89         14.62
+                             0
+pearson                -0.2423
+spearman               -0.2093
+pearson_log_activity   -0.2175
+r_squared               0.0587
+slope_per_100_ratings  -0.0540
+intercept               3.7921
+t_statistic           -19.4055
+t_spearman            -16.6335
+users_below_2           7.0000
+pearson_without_them   -0.2488
+                   users  min_ratings  max_ratings  mean_user_average
+activity_quartile                                                    
+Q1 low              1522           20           44               3.77
+Q2                  1516           45           96               3.77
+Q3                  1499           97          208               3.73
+Q4 high             1503          209         2314               3.54
+Selected users: [1676, 2556, 4028]
+Average pairwise mean absolute difference: 2.1409
+   user_id  num_ratings  avg_rating  std_dev  pct_rating_1  pct_rating_2  pct_rating_3  pct_rating_4  pct_rating_5
+0     1676          865        3.49     1.06          3.35         14.57         30.87         31.91         19.31
+1     2556           47        3.49     1.15          4.26         21.28         14.89         40.43         19.15
+2     4028          537        3.50     1.70         26.07          6.52          6.70         12.85         47.86
+        pair  common_items  jaccard  mean_abs_diff  differ_by_2_or_more_pct  pearson_common_items
+0  1676-2556            11    0.012          2.364                   72.727                -0.451
+1  1676-4028           257    0.224          1.416                   40.078                -0.038
+2  2556-4028            14    0.025          2.643                   71.429                -0.641
+Items rated by all three: 7
+         user_1676  user_2556  user_4028
+item_id                                 
+480              5          1          5
+593              4          2          5
+1270             5          2          5
+2571             5          2          3
+2959             5          1          5
+2997             5          4          5
+3418             4          2          3
+                                    title
+item_id                                  
+480                  Jurassic Park (1993)
+593      Silence of the Lambs, The (1991)
+1270            Back to the Future (1985)
+2571                   Matrix, The (1999)
+2959                    Fight Club (1999)
+2997          Being John Malkovich (1999)
+3418               Thelma & Louise (1991)
+                group  users  valid_pairs  median_pearson  negative_pct  above_0_5_pct  ratings_differ_2plus_pct
+0           All users   6040      5659576           0.177        19.054          4.249                    24.099
+1  Mostly-high raters   3500      1565291           0.145        23.191          3.596                    17.655
+Mean A: 3.0 | Mean B: 3.0
+Pearson: -1.0000
+Raw cosine: 0.5652
+Predicted rating of A for I5: 1.00
+Items averaging exactly 5.0: 10
+Largest number of ratings among them: 3
+
+Most-rated items averaging 4.25 to 4.35:
+      item_id  num_ratings  avg_rating
+2651     2858         3428       4.317
+1106     1196         2990       4.293
+1848     2028         2653       4.337
+2374     2571         2590       4.316
+593       608         2513       4.255
+   average  users  after_one_rating_of_1   drop
+0      5.0      2                  3.667  1.333
+1      4.3    500                  4.293  0.007
+   users  max_standard_error
+0      2               1.414
+1    500               0.089
+
+Saved files in AIE425-Assignment-Group1\section1_statistical_analysis\results\section1_part1 :
+
+  activity_quartiles.csv
+  activity_vs_average.csv
+  activity_vs_average.png
+  category_sensitivity.csv
+  category_summary.csv
+  cleaning_report.csv
+  damaged_titles.csv
+  density_sparsity.csv
+  distribution_shape.csv
+  global_rating_distribution.csv
+  item_index.csv
+  item_long_tail.png
+  item_stats.csv
+  part1_console_output.txt
+  q1_1_pair_agreement.csv
+  q1_3_items_averaging_5.csv
+  q1_3_one_extra_rating.csv
+  q1_3_standard_error_bound.csv
+  rater_categories.png
+  rating_distribution.png
+  rating_matrix.npz
+  summary_statistics.csv
+  three_users.png
+  three_users_comparisons.csv
+  three_users_profiles.csv
+  three_users_shared_items.csv
+  top10pct_items.csv
+  top10pct_share.csv
+  user_categories.csv
+  user_index.csv
+  user_stats.csv
+
+Zipped to: AIE425-Assignment-Group1\section1_statistical_analysis\section1_part1_results.zip

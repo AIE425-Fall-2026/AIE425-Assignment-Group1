@@ -1,0 +1,61 @@
+case,method,neighbor,similarity,rating_on_item,neighbor_mean,centered
+"user 157, item 1240",raw cosine,2388,0.9955,4,4.0,0.0
+"user 157, item 1240",raw cosine,4944,0.9952,5,4.368,0.632
+"user 157, item 1240",raw cosine,2336,0.9941,4,4.111,-0.111
+"user 157, item 1240",raw cosine,2762,0.992,4,3.974,0.026
+"user 157, item 1240",raw cosine,5022,0.9905,4,4.458,-0.458
+"user 157, item 1240",raw cosine,5581,0.9897,5,4.355,0.645
+"user 157, item 1240",raw cosine,3686,0.9891,5,4.433,0.567
+"user 157, item 1240",raw cosine,2369,0.9889,5,4.462,0.538
+"user 157, item 1240",raw cosine,690,0.9883,5,4.383,0.617
+"user 157, item 1240",raw cosine,4174,0.9882,4,4.1,-0.1
+"user 157, item 1240",mean-centered cosine,1649,0.8206,2,3.787,-1.787
+"user 157, item 1240",mean-centered cosine,1691,0.7389,2,3.583,-1.583
+"user 157, item 1240",mean-centered cosine,2762,0.7098,4,3.974,0.026
+"user 157, item 1240",mean-centered cosine,2479,0.7075,3,3.696,-0.696
+"user 157, item 1240",mean-centered cosine,1165,0.7025,4,3.509,0.491
+"user 157, item 1240",mean-centered cosine,4622,0.6984,3,3.5,-0.5
+"user 157, item 1240",mean-centered cosine,1798,0.6886,3,3.473,-0.473
+"user 157, item 1240",mean-centered cosine,2147,0.6578,5,3.578,1.422
+"user 157, item 1240",mean-centered cosine,351,0.6566,2,3.767,-1.767
+"user 157, item 1240",mean-centered cosine,3463,0.6528,4,3.963,0.037
+"user 157, item 1240",Pearson,4538,0.8245,1,2.906,-1.906
+"user 157, item 1240",Pearson,4622,0.8165,3,3.5,-0.5
+"user 157, item 1240",Pearson,2762,0.7979,4,3.974,0.026
+"user 157, item 1240",Pearson,1649,0.7935,2,3.787,-1.787
+"user 157, item 1240",Pearson,1691,0.7477,2,3.583,-1.583
+"user 157, item 1240",Pearson,1798,0.7424,3,3.473,-0.473
+"user 157, item 1240",Pearson,2706,0.7246,3,4.045,-1.045
+"user 157, item 1240",Pearson,351,0.7207,2,3.767,-1.767
+"user 157, item 1240",Pearson,2479,0.7125,3,3.696,-0.696
+"user 157, item 1240",Pearson,1165,0.6917,4,3.509,0.491
+"user 1248, item 3176",raw cosine,135,1.0,4,3.83,0.17
+"user 1248, item 3176",raw cosine,318,1.0,4,4.25,-0.25
+"user 1248, item 3176",raw cosine,459,1.0,4,3.875,0.125
+"user 1248, item 3176",raw cosine,633,1.0,4,3.529,0.471
+"user 1248, item 3176",raw cosine,657,1.0,5,4.133,0.867
+"user 1248, item 3176",raw cosine,1533,1.0,4,3.807,0.193
+"user 1248, item 3176",raw cosine,1710,1.0,5,3.79,1.21
+"user 1248, item 3176",raw cosine,1809,1.0,5,3.167,1.833
+"user 1248, item 3176",raw cosine,2314,1.0,4,3.0,1.0
+"user 1248, item 3176",raw cosine,2382,1.0,5,3.686,1.314
+"user 1248, item 3176",mean-centered cosine,135,1.0,4,3.83,0.17
+"user 1248, item 3176",mean-centered cosine,318,1.0,4,4.25,-0.25
+"user 1248, item 3176",mean-centered cosine,657,1.0,5,4.133,0.867
+"user 1248, item 3176",mean-centered cosine,1809,1.0,5,3.167,1.833
+"user 1248, item 3176",mean-centered cosine,2314,1.0,4,3.0,1.0
+"user 1248, item 3176",mean-centered cosine,2382,1.0,5,3.686,1.314
+"user 1248, item 3176",mean-centered cosine,2630,1.0,4,3.69,0.31
+"user 1248, item 3176",mean-centered cosine,2973,1.0,3,3.455,-0.455
+"user 1248, item 3176",mean-centered cosine,3084,1.0,4,3.738,0.262
+"user 1248, item 3176",mean-centered cosine,3795,1.0,3,4.12,-1.12
+"user 1248, item 3176",Pearson,459,1.0,4,3.875,0.125
+"user 1248, item 3176",Pearson,633,1.0,4,3.529,0.471
+"user 1248, item 3176",Pearson,684,1.0,2,3.853,-1.853
+"user 1248, item 3176",Pearson,1533,1.0,4,3.807,0.193
+"user 1248, item 3176",Pearson,1710,1.0,5,3.79,1.21
+"user 1248, item 3176",Pearson,1745,1.0,4,3.759,0.241
+"user 1248, item 3176",Pearson,2043,1.0,2,2.56,-0.56
+"user 1248, item 3176",Pearson,2392,1.0,2,3.886,-1.886
+"user 1248, item 3176",Pearson,2447,1.0,1,4.205,-3.205
+"user 1248, item 3176",Pearson,2677,1.0,2,3.844,-1.844

@@ -1,0 +1,3 @@
+matrix,entries,MB,reduction_%
+global dense (m x m),36481600,291.8528,
+cluster-restricted (block-diagonal),4049790,32.39832,88.89908885575194

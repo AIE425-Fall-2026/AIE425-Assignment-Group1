@@ -1,0 +1,3 @@
+cost,type,ms_per_query
+prediction - strict,online (per request),0.107
+prediction - global,online (per request),0.678

@@ -1,0 +1,6 @@
+target,neighbor,common,activity,raw_cosine,mean_abs_diff,ratings_target_vs_neighbor
+88,5334,2,low,1.0,4.0,item 908: 5 vs 1; item 1961: 5 vs 1
+510,5214,2,low,1.0,4.0,item 260: 5 vs 1; item 1210: 5 vs 1
+564,1102,2,low,1.0,4.0,item 923: 5 vs 1; item 2028: 5 vs 1
+928,2720,2,medium,1.0,4.0,item 2160: 5 vs 1; item 2291: 5 vs 1
+1408,4539,2,medium,1.0,4.0,item 908: 5 vs 1; item 2028: 5 vs 1

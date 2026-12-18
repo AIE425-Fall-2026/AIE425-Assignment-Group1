@@ -1,0 +1,73 @@
+1000209 ratings loaded
+items: 3706 | 20 target items, 30 target users, 1091 test pairs
+        group  pairs  median_common_raters  mean_common_raters  pct_below_5
+0    frequent  33932                  43.0               81.38         8.18
+1  infrequent  24292                   6.0                7.31        39.89
+   beta  avg_pct_replaced
+0     5              20.0
+1    10              28.5
+2    20              37.0
+3    40              38.5
+Infrequent target 210: top-10 before vs after beta = 40
+   rank  no_discount  beta_40
+0     1         3122      303
+1     2         2737      996
+2     3         3434      383
+3     4         2790     1379
+4     5         3433     3122
+5     6         2444     1286
+6     7          996     3441
+7     8         3628     2126
+8     9         3768      416
+9    10         3906     1562
+   beta     MAE    RMSE  coverage_%
+0     0  0.6708  0.8555     99.9083
+1     5  0.6719  0.8570     99.9083
+2    10  0.6763  0.8624     99.9083
+3    20  0.6786  0.8642     99.9083
+4    40  0.6791  0.8696     99.9083
+      method  overall_coverage_%  ...  RMSE_on_identical  identical_observations
+0  user_best             99.9083  ...             0.8839                    1090
+1  item_best             99.9083  ...             0.8555                    1090
+
+[2 rows x 5 columns]
+         item_group  pairs  ...  RMSE_beta40  change_beta40_minus_beta0
+0   popular (>=800)    348  ...       0.8013                     0.0003
+1      mid (60-799)    713  ...       0.8988                     0.0125
+2  infrequent (<60)     30  ...       0.9258                     0.2198
+
+[3 rows x 6 columns]
+12 files saved in AIE425-Assignment-Group1\results\section2_part2_cs2 :
+
+p2cs2_accuracy_by_beta.csv
+p2cs2_best_configs_compare.csv
+p2cs2_best_configs_predictions.csv
+p2cs2_common_raters.csv
+p2cs2_common_raters_summary.csv
+p2cs2_console_output.txt
+p2cs2_discount_by_popularity.csv
+p2cs2_pct_replaced.csv
+q2_10_high_adj_diff_means.csv
+q2_11_per_user_error.csv
+q2_12_coverage_accuracy.csv
+q2_9_raw_vs_adjusted.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_part2_cs2.zip
+Item pairs with near-identical raw cosine but low/negative adjusted cosine:
+       item_i  item_j  common_raters  raw_cosine  adjusted_cosine
+11077     904    1593             27      0.9835          -0.5785
+8503      597    1593             65      0.9732          -0.5484
+23384     731    1197             21      0.9732          -0.5463
+       item_i  item_j  common_raters  ...  mean_i  mean_j  mean_difference
+23666    2515    2328             22  ...  1.7073  2.9065           1.1992
+7297      597     743             33  ...  3.6294  2.5412           1.0883
+20186    2968    2905             28  ...  3.7025  4.6379           0.9355
+
+[3 rows x 7 columns]
+Correlation(user rating std, item-based MAE) = 0.589
+Low-variance users (bottom 25%) MAE: 0.553
+High-variance users (top 25%) MAE:   0.893
+                                         method  coverage_%     MAE
+0       confident-only (>=10 strong neighbours)     38.0385  0.6153
+1                               full item-based     99.9083  0.6708
+2  full item-based, on the SAME confident pairs     38.0385  0.6153

@@ -1,0 +1,9 @@
+metric,value
+"corr(NP@10, cluster_MAE)",-0.3255
+"corr(NP@10, delta_MAE)",-0.278
+low-NP users (<=0.1): count,16.0
+low-NP users: mean cluster_MAE,0.8271
+low-NP users: mean delta_MAE,0.0736
+high-NP users (>=0.3): count,8.0
+high-NP users: mean cluster_MAE,0.643
+high-NP users: mean delta_MAE,0.0072

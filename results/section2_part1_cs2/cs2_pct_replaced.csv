@@ -1,0 +1,13 @@
+measure,beta,avg_pct_replaced
+raw cosine,5,95.66666666666667
+raw cosine,10,100.0
+raw cosine,20,100.0
+raw cosine,40,100.0
+mean-centered cosine,5,97.0
+mean-centered cosine,10,99.66666666666667
+mean-centered cosine,20,99.66666666666667
+mean-centered cosine,40,100.0
+Pearson,5,96.0
+Pearson,10,99.66666666666667
+Pearson,20,100.0
+Pearson,40,100.0

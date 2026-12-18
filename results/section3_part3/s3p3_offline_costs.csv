@@ -1,0 +1,4 @@
+cost,type,measured_s
+clustering (K-means),offline (one-time),0.508
+similarity precomputation - strict,offline (one-time),0.367
+similarity precomputation - global,offline (one-time),2.714

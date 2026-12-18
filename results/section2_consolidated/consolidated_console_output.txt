@@ -1,0 +1,51 @@
+1000209 ratings loaded
+30 target users | 1091 test pairs
+user similarities: 167,277 pairs in 5.7s | item test-item similarities in 22.7s
+            method family weighting  beta   k     MAE    RMSE  coverage_%
+0       raw cosine   user   without     0  10  0.7662  0.9729    100.0000
+1       raw cosine   user      with    20  10  0.7445  0.9616    100.0000
+2    mean-centered   user   without     0  10  0.7417  0.9303     99.9083
+3    mean-centered   user      with    40  10  0.6871  0.8839     99.9083
+4          Pearson   user   without     0  10  0.7484  0.9369     99.9083
+5          Pearson   user      with    40  10  0.6991  0.9058     99.9083
+6  adjusted cosine   item   without     0  10  0.6708  0.8555     99.9083
+7  adjusted cosine   item      with    40  10  0.6791  0.8696     99.9083
+Neighbour stability:
+            method  top10_kept_after_10pct_removal_%
+0       raw cosine                              58.0
+1    mean-centered                              52.0
+2          Pearson                              52.3
+3  adjusted cosine                              66.0
+Computational cost:
+       family  measured_pairs  measured_seconds  full_matrix_pairs
+0  user-based          167277               5.7           18237780
+1  item-based         2402745              22.7            6865365
+    k     MAE    RMSE  coverage_%
+0   5  0.6697  0.8651     99.9083
+1  10  0.6708  0.8555     99.9083
+2  20  0.6727  0.8530     99.9083
+3  40  0.6791  0.8607     99.9083
+Strongest failure cases (item-based adjusted cosine, no weighting, k = 20):
+ user_id  item_id  rating  prediction  abs_error  item_popularity
+    1248     1649       1       3.942      2.942              159
+    5620     2739       1       3.929      2.929              349
+    3489     1307       1       3.889      2.889             1257
+    4956     3566       1       3.742      2.742              252
+    1141     1304       2       4.682      2.682             1126
+    3737      736       1       3.660      2.660              875
+    3489     3104       1       3.602      2.602              614
+    1141     2038       4       1.484      2.516              159
+    3489     2081       1       3.478      2.478              842
+     999     1298       1       3.427      2.427              302
+
+10 worst cases: mean abs error 2.69; actual rating is 1 in 8 of them (predicted 3.43-3.94).
+6 files saved in AIE425-Assignment-Group1\results\section2_consolidated :
+
+consolidated_comparison.csv
+consolidated_console_output.txt
+consolidated_cost.csv
+consolidated_failure_cases.csv
+consolidated_k_sweep.csv
+consolidated_stability.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_consolidated.zip

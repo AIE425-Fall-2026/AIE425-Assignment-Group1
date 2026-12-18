@@ -1,0 +1,147 @@
+1000209 ratings loaded
+Split: {'train': 640134, 'validation': 160033, 'test': 200042}
+30 target users
+Candidate pairs with >= 2 co-rated items: 167277
+                           value
+median_common               12.0
+mean_common                 19.4
+pct_pairs_common_below_5    19.2
+pct_pairs_common_below_10   43.1
+pct_pairs_common_below_20   67.8
+pct_pairs_common_below_40   87.3
+Mean-centered cosine, target 88: top-10 before vs after beta = 40
+   rank  no_discount  beta_40
+0     1          280     2544
+1     2          281     2334
+2     3          827       62
+3     4         1197     2376
+4     5         1538     3032
+5     6         1821     5838
+6     7         2706     4510
+7     8         2775     1884
+8     9         2828     1465
+9    10         2829     5848
+beta                    5      10     20     40
+measure                                        
+Pearson               96.0   99.7  100.0  100.0
+mean-centered cosine  97.0   99.7   99.7  100.0
+raw cosine            95.7  100.0  100.0  100.0
+Eligible test pairs: 1091
+Mean-centered cosine, before vs after beta = 40 (first rows):
+   target  item  actual  mc_cos_beta0  mc_cos_beta40
+0      88   527       5         4.575          5.000
+1      88   912       5         4.548          5.000
+2      88  1079       3         4.168          4.242
+3      88  1203       5         4.016          4.735
+4      88  1228       4         4.630          4.720
+5      88  1230       5         4.415          4.406
+6      88  1307       4         4.074          4.458
+7      88  1923       5         3.928          4.226
+Test RMSE by beta:
+beta                      0       5       10      20      40
+measure                                                     
+Pearson               0.9369  0.9196  0.9285  0.9214  0.9058
+mean-centered cosine  0.9303  0.9206  0.9151  0.9032  0.8839
+raw cosine            0.9729  0.9710  0.9667  0.9616  0.9559
+Test MAE by beta:
+beta                      0       5       10      20      40
+measure                                                     
+Pearson               0.7484  0.7286  0.7310  0.7212  0.6991
+mean-centered cosine  0.7417  0.7277  0.7247  0.7073  0.6871
+raw cosine            0.7662  0.7579  0.7490  0.7445  0.7394
+Coverage % by beta:
+beta                      0       5       10      20      40
+measure                                                     
+Pearson                99.91   99.91   99.91   99.91   99.91
+mean-centered cosine   99.91   99.91   99.91   99.91   99.91
+raw cosine            100.00  100.00  100.00  100.00  100.00
+Validation pairs: 932
+Validation RMSE by beta:
+beta         0       5       10      20      40
+measure                                        
+mc_cos   0.9232  0.8961  0.8875  0.8878  0.8783
+pearson  0.9370  0.9179  0.9072  0.8985  0.8901
+raw_cos  0.9655  0.9490  0.9392  0.9369  0.9449
+Best beta per measure (lowest validation RMSE):
+                 measure  best_beta  val_RMSE  coverage_%
+9   mean-centered cosine         40    0.8783       100.0
+14               Pearson         40    0.8901       100.0
+3             raw cosine         20    0.9369       100.0
+mean-centered cosine, beta 40 vs 0: improved 588, worsened 489, unchanged 13
+
+Examples where discounting IMPROVED the prediction:
+     user  item  actual  before  after  err_before  err_after  improvement
+988  5106  2012       4   2.311  3.675       1.689      0.325        1.364
+925  4700  3163       5   2.720  4.064       2.280      0.936        1.345
+692  2438  1610       5   3.700  4.990       1.300      0.010        1.290
+Examples where discounting made it WORSE:
+     user  item  actual  before  after  err_before  err_after  improvement
+392  1248  1095       2   3.864  4.992       1.864      2.992       -1.128
+808  3737   434       4   4.015  2.900       0.015      1.100       -1.086
+598  2119  2034       2   2.181  3.198       0.181      1.198       -1.018
+                measure  ...  magnitude_never_grows
+0            raw cosine  ...                   True
+1  mean-centered cosine  ...                   True
+2               Pearson  ...                   True
+
+[3 rows x 5 columns]
+Example (mean-centered): sim = -1.0000 on 2 common items -> DS(beta 40) = -0.0500
+The discount multiplies by a factor in (0, 1], so the sign never changes and the magnitude only shrinks.
+Mean-centered similarity of users 88 and 6 on 2 common items:
+  value:     -1.0000  ->  -0.1000   (increased, i.e. closer to 0)
+  |value|:   1.0000  ->  0.1000   (absolute value reduced)
+                               0
+target                      88.0
+neighbor                     6.0
+common_items                 2.0
+similarity                  -1.0
+DS_beta20                   -0.1
+abs_before                   1.0
+abs_after                    0.1
+rank_by_value_before      5196.0
+rank_by_value_after       4359.0
+rank_by_magnitude_before     9.0
+rank_by_magnitude_after   2409.0
+total_neighbors           5225.0
+Q2.5 - coverage when beta gates neighbours by a minimum co-rating overlap (mean-centered):
+ min_overlap_required  coverage_%
+                    1       99.91
+                    5       99.91
+                   10       99.91
+                   20       99.91
+                   40       96.79
+
+Q2.6 - validation-selected best beta per measure (from Task 7):
+             measure  best_beta  val_RMSE
+mean-centered cosine         40  0.878307
+             Pearson         40  0.890097
+          raw cosine         20  0.936943
+
+Q2.7 - lower original similarity, higher influence after discounting (beta = 40):
+  target: 88
+  neighbor_high_similarity: 281
+  similarity_high: 1.0
+  overlap_high: 2
+  DS_high: 0.05
+  neighbor_low_similarity: 2544
+  similarity_low: 0.506
+  overlap_low: 40
+  DS_low: 0.506
+
+13 files saved in AIE425-Assignment-Group1\results\section2_part1_cs2:
+
+cs2_accuracy_by_beta.csv
+cs2_best_beta.csv
+cs2_console_output.txt
+cs2_discounted_top10.csv
+cs2_improved_worsened.csv
+cs2_negative_undefined.csv
+cs2_overlap_distribution.csv
+cs2_pct_replaced.csv
+cs2_predictions_before_after.csv
+cs2_validation_by_beta.csv
+q2_4_negative_discount_ranking.csv
+q2_5_coverage_vs_min_overlap.csv
+q2_7_influence_reversal.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_part1_cs2.zip

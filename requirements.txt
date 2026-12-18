@@ -1,0 +1,26 @@
+# AIE425 Intelligent Recommender Systems - Assignment 1
+# Python dependencies for the whole project (Sections 1, 2, 3 and utils/).
+#
+# Tested with Python 3.14 on Windows in Visual Studio Code. Any Python 3.10+
+# should work. Install everything with:
+#     py -3 -m venv .venv
+#     .\.venv\Scripts\Activate.ps1      # Windows PowerShell
+#     pip install -r requirements.txt
+#
+# Only standard-library modules (math, sys, time, shutil, pathlib, collections,
+# itertools) are used besides the packages below, so nothing else is required.
+#
+# Note on libraries: the core mathematics (similarity, significance weighting,
+# prediction, WCSS, evaluation metrics, and the Section 3 K-means clustering and
+# silhouette score) is implemented by us in utils/ and in the section scripts.
+# Libraries are used only for data handling and plotting. In particular, no
+# scikit-learn is needed: K-means (Lloyd's algorithm with k-means++ seeding and
+# n_init restarts) and the silhouette coefficient are hand-written.
+
+numpy>=1.24          # vector maths for all similarity / prediction / clustering code
+pandas>=2.0          # loading ratings.csv and building result tables
+scipy>=1.10          # scipy.sparse: the sparse user-item rating matrix (Section 1)
+matplotlib>=3.7      # all plots (rating distributions, elbow/silhouette, scatter)
+
+# Versions this project was last run with (for exact reproduction):
+#   numpy 2.5.2 | pandas 3.0.5 | scipy 1.17.1 | matplotlib 3.11.1

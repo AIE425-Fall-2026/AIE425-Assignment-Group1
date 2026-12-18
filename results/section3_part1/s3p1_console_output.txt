@@ -1,0 +1,101 @@
+1000209 ratings loaded
+training ratings: 800167 | users with training data: 6040
+
+users with training ratings: 6040
+eligible users (>= 2 training ratings): 6040
+
+Feature summary (raw):
+       mean_rating  log_count  rating_std
+count    6040.0000  6040.0000   6040.0000
+mean        3.7027     4.4081      1.0000
+std         0.4345     0.9672      0.2058
+min         1.0000     2.4849      0.0000
+25%         3.4404     3.6109      0.8587
+50%         3.7391     4.3438      0.9878
+75%         4.0000     5.1180      1.1279
+max         4.9583     7.5496      1.8338
+
+After Z-score each feature has mean ~ 0 and std ~ 1:
+       feature        mu     sigma  z_mean  z_std
+0  mean_rating  3.702699  0.434461    -0.0    1.0
+1    log_count  4.408052  0.967126    -0.0    1.0
+2   rating_std  1.000002  0.205784     0.0    1.0
+K= 5  WCSS=    6800.2  silhouette=0.2510  sizes min/max = 720/1693
+K=10  WCSS=    4496.6  silhouette=0.2362  sizes min/max = 306/926
+K=15  WCSS=    3491.3  silhouette=0.2349  sizes min/max = 167/644
+K=20  WCSS=    2926.0  silhouette=0.2321  sizes min/max = 111/516
+K=30  WCSS=    2281.1  silhouette=0.2242  sizes min/max = 41/330
+K=50  WCSS=    1605.8  silhouette=0.2309  sizes min/max = 2/214
+
+Cluster-quality summary:
+    K       WCSS  silhouette  min_cluster  max_cluster  mean_cluster
+0   5  6800.2374      0.2510          720         1693     1208.0000
+1  10  4496.5826      0.2362          306          926      604.0000
+2  15  3491.3227      0.2349          167          644      402.6667
+3  20  2926.0224      0.2321          111          516      302.0000
+4  30  2281.0689      0.2242           41          330      201.3333
+5  50  1605.7945      0.2309            2          214      120.8000
+
+saved: s3p1_elbow_silhouette.png
+
+Elbow / silhouette decision table:
+    K       WCSS  wcss_reduction_%  silhouette
+0   5  6800.2374               NaN      0.2510
+1  10  4496.5826             33.88      0.2362
+2  15  3491.3227             22.36      0.2349
+3  20  2926.0224             16.19      0.2321
+4  30  2281.0689             22.04      0.2242
+5  50  1605.7945             29.60      0.2309
+
+Selected configuration: K = 10
+
+Cluster profiles (K = 10):
+         users  avg_mean_rating  avg_n_ratings  avg_rating_std
+cluster                                                       
+0          744            4.031        160.664           0.809
+1          926            3.944         35.437           0.889
+2          513            3.265         53.520           0.958
+3          458            4.345         42.266           0.692
+4          532            3.465        168.265           1.224
+5          637            3.772         32.268           1.181
+6          812            3.846        101.363           1.029
+7          306            2.846        380.007           1.185
+8          326            3.101         40.693           1.386
+9          786            3.559        355.060           0.959
+
+target users: 30 | eligible test pairs: 1091
+
+Global vs clustering-based CF (same 30 targets, beta=40, k=10):
+                       method     MAE    RMSE  coverage_%  similarity_pairs  build_seconds  cost_vs_global_x
+0                   global CF  0.6871  0.8839     99.9083            166786           2.86               1.0
+1  clustering-based CF (K=10)  0.7112  0.9174     98.7168             18281           0.38               9.1
+
+Q3.1 - silhouette vs recommendation accuracy by K:
+                   config  silhouette    RMSE  coverage_%
+0  global (no clustering)         NaN  0.8839     99.9083
+1                     K=5      0.2510  0.8884     99.4500
+2                    K=10      0.2362  0.9174     98.7168
+3                    K=15      0.2349  0.9086     97.9835
+4                    K=20      0.2321  0.9369     98.1668
+5                    K=30      0.2242  0.9517     96.7919
+6                    K=50      0.2309  0.9501     94.9588
+
+Q3.2 - same-cluster user pairs with negative Pearson correlation:
+   cluster  user_a  user_b  pearson  co_rated
+0        0       9      28   -0.328        14
+1        1       3     350   -0.533        10
+2        2      13    1342   -0.582        10
+
+11 files saved in AIE425-Assignment-Group1\results\section3_part1:
+
+q3_1_silhouette_vs_accuracy.csv
+q3_2_same_cluster_negative_pearson.csv
+s3p1_cf_comparison.csv
+s3p1_cluster_profiles.csv
+s3p1_cluster_quality.csv
+s3p1_cluster_sizes.csv
+s3p1_console_output.txt
+s3p1_elbow_silhouette.png
+s3p1_user_cluster_assignments.csv
+s3p1_user_features.csv
+s3p1_user_features_scaled.csv

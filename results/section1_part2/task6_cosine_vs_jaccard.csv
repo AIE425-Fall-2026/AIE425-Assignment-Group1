@@ -1,0 +1,3 @@
+group,pairs,high_cosine,high_jaccard,both,pct_of_high_cosine_with_high_jaccard,pct_of_high_jaccard_with_high_cosine,pct_of_all_with_high_jaccard,pearson_cosine_jaccard
+all eligible pairs,176361,23817,17645,66,0.27711298652223204,0.37404363842448285,10.005046467189457,-0.0888651179886911
+pairs with 20+ common items,53913,185,16460,32,17.2972972972973,0.19441069258809235,30.530669782798213,0.08981997689676557

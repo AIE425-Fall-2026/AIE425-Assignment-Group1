@@ -1,0 +1,224 @@
+1000209 ratings loaded
+            ratings  percent
+split                       
+train        640134     64.0
+validation   160033     16.0
+test         200042     20.0
+Eligible users: 4254 of 6040
+          count  min   max
+activity                  
+low        1418   21    83
+medium     1418   83   175
+high       1418  175  1899
+    user_id  fit_ratings  train_ratings  test_ratings activity
+0        88           37             52            16      low
+1       510           66             83            16      low
+2       564           33             39            11      low
+3      1014           25             28            11      low
+4      1248           65             82            12      low
+5      3580           43             57            15      low
+6      4320           57             66            15      low
+7      4440           47             57            28      low
+8      5106           51             61            13      low
+9      5262           47             53            11      low
+10      323           71             99            19   medium
+11      928          140            173            39   medium
+12     1267          108            140            30   medium
+13     1408           86            111            25   medium
+14     2119          111            139            39   medium
+15     3489           74             91            14   medium
+16     3737           83            118            32   medium
+17     4511           96            122            25   medium
+18     4700          113            140            22   medium
+19     5413          142            174            46   medium
+20      157          248            322           105     high
+21      999          265            336            76     high
+22     1141          293            371            95     high
+23     1586          253            322            93     high
+24     2051          170            199            30     high
+25     2258          236            292            66     high
+26     2438          159            176            24     high
+27     3679          247            313            71     high
+28     4956          156            202            51     high
+29     5620          142            178            41     high
+        activity  train_ratings  candidates  no_overlap  median   mean  max  pct_candidates_1_to_5
+user_id                                                                                           
+88           low             52        5785         254     6.0   8.37   42                  48.21
+510          low             83        5863         176     9.0  12.99   62                  35.43
+564          low             39        5661         378     5.0   6.38   30                  54.32
+1014         low             28        5341         698     3.0   4.57   21                  69.67
+1248         low             82        5785         254     7.0  10.38   67                  41.30
+3580         low             57        5744         295     7.0   9.60   45                  43.85
+4320         low             66        5817         222     8.0  11.66   55                  39.38
+4440         low             57        5753         286     6.0   8.32   43                  47.77
+5106         low             61        5488         551     6.0   8.73   48                  47.49
+5262         low             53        5473         566     4.0   4.81   31                  69.27
+323       medium             99        6008          31    12.0  15.48   73                  20.69
+928       medium            173        5985          54    11.0  17.04  133                  27.92
+1267      medium            140        6013          26    14.0  18.78  107                  20.19
+1408      medium            111        5597         442     7.0  12.64   80                  43.51
+2119      medium            139        6022          17    16.0  21.54  102                  15.06
+3489      medium             91        5967          72    10.0  14.30   68                  27.89
+3737      medium            118        5957          82    11.0  16.90   94                  25.23
+4511      medium            122        5918         121     9.0  14.07   92                  33.93
+4700      medium            140        5987          52    12.0  18.65  105                  24.49
+5413      medium            174        6027          12    16.0  22.49  127                  14.95
+157         high            322        6035           4    23.0  34.84  237                   7.94
+999         high            336        6024          15    19.5  32.19  229                  10.69
+1141        high            371        6038           1    21.0  32.31  241                   8.10
+1586        high            322        6032           7    24.0  35.94  232                   7.26
+2051        high            199        5939         100    13.0  21.57  142                  23.34
+2258        high            292        6033           6    19.0  29.19  187                  10.34
+2438        high            176        6001          38    12.0  18.49  119                  21.83
+3679        high            313        6030           9    24.0  36.39  229                   8.94
+4956        high            202        6014          25    15.0  22.79  151                  16.53
+5620        high            178        6024          15    16.0  23.91  131                  15.26
+          count  median   mean  max  pct_1_to_5
+activity                                       
+low       56710     6.0   8.64   67       49.38
+medium    59481    12.0  17.23  133       25.24
+high      60170    18.0  28.78  241       13.00
+Target-candidate pairs: 181170 | with at least 1 co-rated item: 176361
+All eligible pairs: median common = 11, 1 to 5 common = 28.83%
+Share of pairs with at least 1 co-rated item: 97.35%
+   target  neighbor  common activity  raw_cosine  mean_abs_diff            ratings_target_vs_neighbor
+0      88      5334       2      low         1.0            4.0   item 908: 5 vs 1; item 1961: 5 vs 1
+1     510      5214       2      low         1.0            4.0   item 260: 5 vs 1; item 1210: 5 vs 1
+2     564      1102       2      low         1.0            4.0   item 923: 5 vs 1; item 2028: 5 vs 1
+3     928      2720       2   medium         1.0            4.0  item 2160: 5 vs 1; item 2291: 5 vs 1
+4    1408      4539       2   medium         1.0            4.0   item 908: 5 vs 1; item 2028: 5 vs 1
+Pairs with 1 common item: 9084, all with cosine 1: True
+Pairs with 2-5 common items: 41756, cosine >= 0.99: 11441 (27.40%)
+Pairs tied at the largest gap of 4: 15, from 11 target users
+   target  neighbor  common activity  raw_cosine  mean_abs_diff
+0      88      1285      42      low      0.9445         1.0952
+1     510       438      62      low      0.9574         0.8710
+2     564      4169      30      low      0.9582         0.8667
+3     928      4169     133   medium      0.9689         0.8120
+4    1408      4277      80   medium      0.9440         1.2000
+   target  neighbor_small  common_small  raw_cosine_small  mean_abs_diff_small  neighbor_large  common_large  raw_cosine_large  mean_abs_diff_large
+0      88            5334             2               1.0                  4.0            1285            42            0.9445               1.0952
+1     510            5214             2               1.0                  4.0             438            62            0.9574               0.8710
+2     564            1102             2               1.0                  4.0            4169            30            0.9582               0.8667
+3     928            2720             2               1.0                  4.0            4169           133            0.9689               0.8120
+4    1408            4539             2               1.0                  4.0            4277            80            0.9440               1.2000
+               count    mean  median     min     max     std  pct_cosine_0_99_up  mean_rating_gap
+overlap_group                                                                                    
+1               9084  1.0000  1.0000  1.0000  1.0000  0.0000            100.0000           1.0457
+2-5            41756  0.9568  0.9733  0.4281  1.0000  0.0503             27.3997           1.0294
+6-20           74224  0.9518  0.9599  0.5771  1.0000  0.0341              4.2170           0.9822
+21-50          37662  0.9512  0.9560  0.6791  0.9960  0.0253              0.4142           0.9634
+51+            13635  0.9514  0.9556  0.7513  0.9926  0.0217              0.0440           0.9403
+            type  target  neighbor  target_items  neighbor_items  common  union  jaccard  max_possible_jaccard  raw_cosine
+0  small overlap      88      5334            52              44       2     94   0.0213                0.8462      1.0000
+1  small overlap     510      5214            83              24       2    105   0.0190                0.2892      1.0000
+2  small overlap     564      1102            39              20       2     57   0.0351                0.5128      1.0000
+3  small overlap     928      2720           173              31       2    202   0.0099                0.1792      1.0000
+4  small overlap    1408      4539           111              90       2    199   0.0101                0.8108      1.0000
+5  large overlap      88      1285            52             930      42    940   0.0447                0.0559      0.9445
+6  large overlap     510       438            83             481      62    502   0.1235                0.1726      0.9574
+7  large overlap     564      4169            39            1899      30   1908   0.0157                0.0205      0.9582
+8  large overlap     928      4169           173            1899     133   1939   0.0686                0.0911      0.9689
+9  large overlap    1408      4277           111            1383      80   1414   0.0566                0.0803      0.9440
+All eligible pairs: median Jaccard = 0.0490, maximum = 0.2941
+                 group  pairs     min    mean     max     std  pct_below_0_90
+1    Low overlap (1-5)  50840  0.4281  0.9645  1.0000  0.0485          9.2231
+0  Intermediate (6-29)  92274  0.5771  0.9518  1.0000  0.0327          6.9575
+2   High overlap (30+)  33247  0.6791  0.9511  0.9948  0.0232          3.3597
+High cosine: >= 0.99 | High Jaccard: >= 0.1146
+group                                 all eligible pairs  pairs with 20+ common items
+pairs                                        176361.0000                   53913.0000
+high_cosine                                   23817.0000                     185.0000
+high_jaccard                                  17645.0000                   16460.0000
+both                                             66.0000                      32.0000
+pct_of_high_cosine_with_high_jaccard              0.2771                      17.2973
+pct_of_high_jaccard_with_high_cosine              0.3740                       0.1944
+pct_of_all_with_high_jaccard                     10.0050                      30.5307
+pearson_cosine_jaccard                           -0.0889                       0.0898
+                               case  target  neighbor  common  raw_cosine  jaccard  mean_abs_diff
+148688  high cosine, lowest Jaccard    2051      3754       2      1.0000   0.0045         0.0000
+153717  high Jaccard, lowest cosine    2258      2744      51      0.7513   0.1413         2.4118
+83074        highest Jaccard of all    1408      4569      40      0.9329   0.2941         1.0750
+Pairs with 10+ common items and gap <= 0.25: 133
+Of these, with low relative overlap: 13 pairs from 10 target users
+   target  neighbor  common  identical_ratings  mean_abs_diff  raw_cosine  jaccard  target_items  neighbor_items  pct_of_target_history  pct_of_neighbor_history
+0    2051      5464      13                 12         0.0769      0.9982   0.0451           199             102                 6.5327                  12.7451
+1    2258      1288      10                  9         0.1000      0.9976   0.0262           292             100                 3.4247                  10.0000
+2    4440      5874      10                  9         0.1000      0.9968   0.0341            57             246                17.5439                   4.0650
+3     323      5182      14                 12         0.1429      0.9962   0.0427            99             243                14.1414                   5.7613
+4    1586      5768      11                  9         0.1818      0.9968   0.0298           322              58                 3.4161                  18.9655
+Constructed: cosine = 1.0000, Jaccard = 0.001001
+Pairs with 2+ common items and cosine 1: 2694, of which Jaccard < 0.01: 266
+        target  neighbor  common  raw_cosine  jaccard  target_items  neighbor_items
+148688    2051      3754       2         1.0   0.0045           199             245
+                 user  target  neighbor  common  mean_abs_diff  raw_cosine  jaccard
+133431   A (3 common)    1141       574       3         0.0000      1.0000   0.0078
+135600  B (30 common)    1141      2744      30         2.6333      0.6791   0.0651
+A [(5, 5), (5, 5), (5, 5)]
+B [(5, 1), (4, 1), (3, 1), (2, 1), (3, 1), (2, 5), (4, 1), (2, 1), (1, 1), (5, 1), (5, 1), (3, 1), (5, 1), (3, 1), (3, 1), (3, 1), (4, 1), (2, 1), (3, 1), (3, 1), (4, 1), (3, 1), (3, 1), (4, 1), (5, 1), (5, 1), (5, 1), (4, 1), (2, 5), (5, 1)]
+Items B rated 1: 28 of 30
+        count     std  mean_gap
+common                         
+3       10825  0.0526    1.0417
+30       1500  0.0255    0.9555
+Constructed: 2 items = 1.0000, after adding (1, 5) = 0.8737
+Users 88 and 1285: 42 common items
+Added items that raised cosine: 21, lowered it: 20, no change: 0
+    items_used  added_item  rating_a  rating_b  raw_cosine
+0            1          11         4         4      1.0000
+1            2         110         4         5      0.9939
+2            3         111         5         5      0.9945
+4            5         480         3         5      0.9843
+9           10         924         4         4      0.9779
+19          20        1244         3         5      0.9757
+29          30        1704         5         5      0.9530
+41          42        3730         2         5      0.9445
+21 result files saved in C:\Users\Ahmed elmasry\OneDrive - GALALA University\Desktop\results\section1_part2 :
+
+pair_similarities.csv
+part2_console_output.txt
+q1_4_cosine1_low_jaccard.csv
+q1_5_groups.csv
+q1_5_three_vs_thirty.csv
+q1_6_cosine_trace.csv
+ratings_split_seed425.csv
+target_users.csv
+task1_corated_counts.csv
+task1_summary_by_activity.csv
+task1_summary_per_target.csv
+task2_small_overlap_pairs.csv
+task3_cosine_by_overlap.csv
+task3_large_overlap_pairs.csv
+task3_side_by_side.csv
+task4_jaccard_selected_pairs.csv
+task5_cosine_vs_overlap.png
+task5_overlap_groups.csv
+task6_cosine_vs_jaccard.csv
+task6_counterexamples.csv
+task7_agree_low_overlap.csv
+
+Zipped to: C:\Users\Ahmed elmasry\OneDrive - GALALA University\Desktop\section1_part2_results.zip
+   no                                      claim_tested                                 users          data                                                                  evidence
+0   1    Nearly equal averages mean similar preferences                         2556 and 4028   all ratings                    means 3.49 and 3.50; Pearson -0.641 on 14 common items
+1   2              Cosine 1.0 means the two users agree                           88 and 5334  80% training                        cosine 1.0000; item 908: 5 vs 1; item 1961: 5 vs 1
+2   3               High cosine comes with high Jaccard                         2051 and 3754  80% training        cosine 1.0000; Jaccard 0.0045; 2 common of 199 and 245 rated items
+3   4  The neighbour with more common items agrees more  target 1141; neighbours 574 and 2744  80% training             3 items: mean difference 0.00; 30 items: mean difference 2.63
+4   5           Each added common item increases cosine                           88 and 1285  80% training  cosine 1.0000 with 1 item, 0.9445 with 42; 20 of 41 additions lowered it
+   characteristic                                      measure    value
+0        Sparsity                  missing user-item cells (%)    95.53
+1        Sparsity  median common items, target-candidate pairs    11.00
+2        Sparsity              pairs with 1-5 common items (%)    28.83
+3   Rating habits                          lowest user average     1.02
+4   Rating habits                         highest user average     4.96
+5   Rating habits                        ratings of 4 or 5 (%)    57.52
+6      Raw cosine                          mean over all pairs     0.96
+7      Raw cosine                  pairs at 0.90 or higher (%)    93.07
+8       Long tail   share of ratings held by top 10% items (%)    44.45
+9       Long tail    items with fewer than 10 training ratings   482.00
+10      Long tail                    items present in training  3706.00
+11       Activity                      median ratings per user    96.00
+12       Activity                     maximum ratings per user  2314.00
+13       Activity         median overlap, low-activity targets     6.00
+14       Activity        median overlap, high-activity targets    18.00
+
+Section ONE summary added. Re-zipped to: C:\Users\Ahmed elmasry\OneDrive - GALALA University\Desktop\section1_part2_results.zip

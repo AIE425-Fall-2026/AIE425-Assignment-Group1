@@ -1,0 +1,16 @@
+characteristic,measure,value
+Sparsity,missing user-item cells (%),95.53163743776872
+Sparsity,"median common items, target-candidate pairs",11.0
+Sparsity,pairs with 1-5 common items (%),28.827235046297083
+Rating habits,lowest user average,1.015384615384615
+Rating habits,highest user average,4.962962962962963
+Rating habits,ratings of 4 or 5 (%),57.516079139459855
+Raw cosine,mean over all pairs,0.9553271708261445
+Raw cosine,pairs at 0.90 or higher (%),93.06762833052659
+Long tail,share of ratings held by top 10% items (%),44.45410909119994
+Long tail,items with fewer than 10 training ratings,482.0
+Long tail,items present in training,3706.0
+Activity,median ratings per user,96.0
+Activity,maximum ratings per user,2314.0
+Activity,"median overlap, low-activity targets",6.0
+Activity,"median overlap, high-activity targets",18.0

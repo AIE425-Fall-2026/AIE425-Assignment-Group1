@@ -1,0 +1,83 @@
+1000209 ratings loaded
+m (clustered users) = 6040
+cluster sizes ready for K in [5, 10, 15, 20, 30, 50]
+
+Number of users           m = 6040
+C_global = m(m-1)/2         = 18,237,780
+
+C_cluster (K = 10) = sum of m_c(m_c-1)/2 = 2,021,875
+   cluster  m_c  comparisons
+0        0  744       276396
+1        1  926       428275
+2        2  513       131328
+3        3  458       104653
+4        4  532       141246
+5        5  637       202566
+6        6  812       329266
+7        7  306        46665
+8        8  326        52975
+9        9  786       308505
+
+Selected K = 10:  reduction = 88.91%   reduction factor = 9.02x
+    K  C_global  C_cluster  reduction_%  reduction_factor
+0   5  18237780    3958645      78.2943            4.6071
+1  10  18237780    2021875      88.9138            9.0202
+2  15  18237780    1368890      92.4942           13.3230
+3  20  18237780    1023074      94.3904           17.8265
+4  30  18237780     677850      96.2833           26.9053
+5  50  18237780     418787      97.7037           43.5491
+
+offline K-means time (K=10) = 0.508s
+Task 5 - measured stage times (seconds):
+        stage  global_s  strict_s  time_reduction_x
+0  similarity    2.7135    0.3669            7.3951
+1  prediction    0.7396    0.1171            6.3163
+
+Task 6 - reduction factor, theory vs measured:
+   theoretical_count_factor  measured_sim_time_factor  measured_total_time_factor
+0                      9.02                     7.395                       7.134
+
+Task 7 - memory for similarity matrices (float64):
+                                matrix   entries      MB  reduction_%
+0                 global dense (m x m)  36481600  291.85          NaN
+1  cluster-restricted (block-diagonal)   4049790   32.40         88.9
+
+Task 8 - actual clustering is 11.0% above the balanced ideal
+                                 scenario  C_cluster  pct_of_global
+0               balanced (604 users each)    1821060           9.99
+1                        actual (306-926)    2021875          11.09
+2  worst case (one 6031, rest singletons)   18183465          99.70
+
+Task 9 - K vs efficiency, accuracy and coverage:
+    K  reduction_%    RMSE  coverage_%
+0   5      78.2943  0.8884     99.4500
+1  10      88.9138  0.9174     98.7168
+2  15      92.4942  0.9086     97.9835
+3  20      94.3904  0.9369     98.1668
+4  30      96.2833  0.9517     96.7919
+5  50      97.7037  0.9501     94.9588
+
+Task 10 - offline (paid once, amortized over all future recommendations):
+                                 cost                type  measured_s
+0                clustering (K-means)  offline (one-time)       0.508
+1  similarity precomputation - strict  offline (one-time)       0.367
+2  similarity precomputation - global  offline (one-time)       2.714
+
+Task 10 - online (paid on every recommendation request = user-facing latency):
+                  cost                  type  ms_per_query
+0  prediction - strict  online (per request)         0.107
+1  prediction - global  online (per request)         0.678
+
+11 files saved in AIE425-Assignment-Group1\results\section3_part3:
+
+s3p3_cluster_cost_K10.csv
+s3p3_complexity_by_k.csv
+s3p3_console_output.txt
+s3p3_global_cost.csv
+s3p3_imbalance.csv
+s3p3_k_effect.csv
+s3p3_measured_times.csv
+s3p3_memory.csv
+s3p3_offline_costs.csv
+s3p3_online_costs.csv
+s3p3_theory_vs_measured.csv

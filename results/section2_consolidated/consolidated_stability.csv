@@ -1,0 +1,5 @@
+method,top10_kept_after_10pct_removal_%
+raw cosine,58.0
+mean-centered,52.0
+Pearson,52.333333333333336
+adjusted cosine,66.0

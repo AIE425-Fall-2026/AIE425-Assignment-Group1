@@ -1,0 +1,4 @@
+method,coverage_%,MAE
+confident-only (>=10 strong neighbours),38.03849679193401,0.6152872888688136
+full item-based,99.9083409715857,0.6707809157780763
+"full item-based, on the SAME confident pairs",38.03849679193401,0.6152872888688136

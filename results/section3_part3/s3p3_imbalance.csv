@@ -1,0 +1,4 @@
+scenario,C_cluster,pct_of_global
+balanced (604 users each),1821060,9.985096870342772
+actual (306-926),2021875,11.086190314829985
+"worst case (one 6031, rest singletons)",18183465,99.70218414741268

@@ -1,0 +1,3 @@
+method,overall_coverage_%,MAE_on_identical,RMSE_on_identical,identical_observations
+user_best,99.9083409715857,0.6871100509441557,0.8838675664183836,1090
+item_best,99.9083409715857,0.6707809157780763,0.855524544116283,1090

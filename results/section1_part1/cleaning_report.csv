@@ -1,0 +1,11 @@
+check,count
+exact duplicate rows,0
+duplicate user-item ID pairs,0
+non-positive user or item IDs,0
+item IDs not listed in movies.csv,0
+non-positive timestamps,0
+duplicate item IDs in movies.csv,0
+titles stored under 2+ item IDs,0
+movies listed in movies.csv,3883
+listed movies with no ratings,177
+titles with damaged characters,50

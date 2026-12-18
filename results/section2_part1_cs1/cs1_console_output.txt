@@ -1,0 +1,178 @@
+1000209 ratings loaded
+Split: {'train': 640134, 'validation': 160033, 'test': 200042}
+30 target users: [88, 510, 564, 1014, 1248, 3580, 4320, 4440, 5106, 5262, 323, 928, 1267, 1408, 2119, 3489, 3737, 4511, 4700, 5413, 157, 999, 1141, 1586, 2051, 2258, 2438, 3679, 4956, 5620]
+Candidate pairs with >= 2 co-rated items: 167277
+         defined  positive  negative
+raw_cos   167277    167277         0
+mc_cos    166786    120421     46169
+pearson   155845    106141     44837
+Top-10 neighbours of target 88 by each method:
+method  raw_cos  mc_cos  pearson
+rank                            
+1             6     280       38
+2            38     281       51
+3           105     827       64
+4           110    1197       77
+5           226    1538       86
+6           248    1821      105
+7           279    2706      110
+8           280    2775      154
+9           281    2828      177
+10          292    2829      191
+Average shared neighbours (out of 10): raw & mc = 4.20, mc & pearson = 0.43, raw & pearson = 2.53
+Targets whose nearest (top-1) neighbour differs across methods: 30 of 30
+
+Five strongest ranking-reversal cases:
+    target  shared_raw_mc  ...  same_top1_neighbor  divergence
+1      510              2  ...               False          28
+10     323              1  ...               False          27
+3     1014              3  ...               False          26
+9     5262              0  ...               False          26
+0       88              2  ...               False          25
+
+[5 rows x 7 columns]
+======================================================================
+Target user 157  |  test item 1240  |  actual rating 4
+User 157 overall training mean = 3.714
+
+  raw cosine: 10 neighbours used (top 10 positive that rated item 1240)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0      2388      0.9955               4          4.000     0.000
+1      4944      0.9952               5          4.368     0.632
+2      2336      0.9941               4          4.111    -0.111
+3      2762      0.9920               4          3.974     0.026
+4      5022      0.9905               4          4.458    -0.458
+5      5581      0.9897               5          4.355     0.645
+6      3686      0.9891               5          4.433     0.567
+7      2369      0.9889               5          4.462     0.538
+8       690      0.9883               5          4.383     0.617
+9      4174      0.9882               4          4.100    -0.100
+  prediction = Σ sim·r / Σ sim = 4.500
+
+  mean-centered cosine: 10 neighbours used (top 10 positive that rated item 1240)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0      1649      0.8206               2          3.787    -1.787
+1      1691      0.7389               2          3.583    -1.583
+2      2762      0.7098               4          3.974     0.026
+3      2479      0.7075               3          3.696    -0.696
+4      1165      0.7025               4          3.509     0.491
+5      4622      0.6984               3          3.500    -0.500
+6      1798      0.6886               3          3.473    -0.473
+7      2147      0.6578               5          3.578     1.422
+8       351      0.6566               2          3.767    -1.767
+9      3463      0.6528               4          3.963     0.037
+  prediction = mean_u + Σ sim·(r - mean_v) / Σ sim = 3.197
+
+  Pearson: 10 neighbours used (top 10 positive that rated item 1240)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0      4538      0.8245               1          2.906    -1.906
+1      4622      0.8165               3          3.500    -0.500
+2      2762      0.7979               4          3.974     0.026
+3      1649      0.7935               2          3.787    -1.787
+4      1691      0.7477               2          3.583    -1.583
+5      1798      0.7424               3          3.473    -0.473
+6      2706      0.7246               3          4.045    -1.045
+7       351      0.7207               2          3.767    -1.767
+8      2479      0.7125               3          3.696    -0.696
+9      1165      0.6917               4          3.509     0.491
+  prediction = mean_u + Σ sim·(r - mean_v) / Σ sim = 2.777
+======================================================================
+Target user 1248  |  test item 3176  |  actual rating 5
+User 1248 overall training mean = 3.573
+
+  raw cosine: 10 neighbours used (top 10 positive that rated item 3176)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0       135         1.0               4          3.830     0.170
+1       318         1.0               4          4.250    -0.250
+2       459         1.0               4          3.875     0.125
+3       633         1.0               4          3.529     0.471
+4       657         1.0               5          4.133     0.867
+5      1533         1.0               4          3.807     0.193
+6      1710         1.0               5          3.790     1.210
+7      1809         1.0               5          3.167     1.833
+8      2314         1.0               4          3.000     1.000
+9      2382         1.0               5          3.686     1.314
+  prediction = Σ sim·r / Σ sim = 4.400
+
+  mean-centered cosine: 10 neighbours used (top 10 positive that rated item 3176)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0       135         1.0               4          3.830     0.170
+1       318         1.0               4          4.250    -0.250
+2       657         1.0               5          4.133     0.867
+3      1809         1.0               5          3.167     1.833
+4      2314         1.0               4          3.000     1.000
+5      2382         1.0               5          3.686     1.314
+6      2630         1.0               4          3.690     0.310
+7      2973         1.0               3          3.455    -0.455
+8      3084         1.0               4          3.738     0.262
+9      3795         1.0               3          4.120    -1.120
+  prediction = mean_u + Σ sim·(r - mean_v) / Σ sim = 3.966
+
+  Pearson: 10 neighbours used (top 10 positive that rated item 3176)
+   neighbor  similarity  rating_on_item  neighbor_mean  centered
+0       459         1.0               4          3.875     0.125
+1       633         1.0               4          3.529     0.471
+2       684         1.0               2          3.853    -1.853
+3      1533         1.0               4          3.807     0.193
+4      1710         1.0               5          3.790     1.210
+5      1745         1.0               4          3.759     0.241
+6      2043         1.0               2          2.560    -0.560
+7      2392         1.0               2          3.886    -1.886
+8      2447         1.0               1          4.205    -3.205
+9      2677         1.0               2          3.844    -1.844
+  prediction = mean_u + Σ sim·(r - mean_v) / Σ sim = 2.862
+Eligible test pairs: 1091
+   target  item  actual  pred_raw_cos  pred_mc_cos  pred_pearson
+0      88   527       5         4.800        4.575         4.731
+1      88   912       5         4.400        4.548         4.531
+2      88  1079       3         4.001        4.168         4.321
+3      88  1203       5         3.698        4.016         4.202
+4      88  1228       4         4.300        4.630         4.342
+5      88  1230       5         3.800        4.415         4.264
+6      88  1307       4         4.100        4.074         4.978
+7      88  1923       5         3.500        3.928         4.087
+8      88  1945       5         4.499        4.430         4.313
+9      88  2028       5         4.800        4.583         4.701
+                 method     MAE    RMSE  predictions_P  eligible_E  coverage_%
+0            raw cosine  0.7662  0.9729           1091        1091    100.0000
+1  mean-centered cosine  0.7417  0.9303           1090        1091     99.9083
+2               Pearson  0.7484  0.9369           1090        1091     99.9083
+9 files saved in AIE425-Assignment-Group1\results\section2_part1_cs1 :
+
+cs1_accuracy.csv
+cs1_console_output.txt
+cs1_neighbor_overlap.csv
+cs1_predictions.csv
+cs1_ranking_reversal_cases.csv
+cs1_target_users.csv
+cs1_top10_neighbors.csv
+cs1_user_similarities.csv
+cs1_worked_examples.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_part1_cs1.zip
+Pairs with Pearson <= -0.99: 2763; highest raw cosine among them: 0.9842
+Example users 3737 and 1971: raw cosine = 0.9842, Pearson = -1.0000
+   item  rating_user_3737  rating_user_1971  centered_3737  centered_1971
+0  1028                 5                 4            0.8           -0.8
+1  1270                 4                 5           -0.2            0.2
+2  1307                 4                 5           -0.2            0.2
+3  2599                 4                 5           -0.2            0.2
+4  2918                 4                 5           -0.2            0.2
+Raw cosine is closer than mean-centered on 528 of 1090 pairs (48.4%)
+Users where raw MAE < mean-centered MAE: 13 of 30
+
+Users with the largest raw-cosine advantage:
+        raw_mae  mc_mae  pairs  raw_better    gap
+target                                           
+4700      0.823   1.078     22        True  0.255
+2438      0.842   0.993     24        True  0.151
+1014      0.809   0.951     11        True  0.142
+
+Example: user 1014 item 1196 actual 4 -> raw 4.30 (err 0.30), mean-centered 2.91 (err 1.09)
+51 test pairs where mean-centered and Pearson pick different neighbours but predict within 0.01
+   target  item  shared_neighbors  pred_mean_centered  pred_pearson  abs_diff
+0     157   318                 7              4.4124        4.4066    0.0058
+1     157   858                 5              4.5380        4.5280    0.0099
+2     157  1307                 7              4.1824        4.1793    0.0031
+3     157  2311                 5              3.4152        3.4202    0.0050
+4     157  3671                 8              4.1704        4.1716    0.0012

@@ -1,0 +1,4 @@
+measure,negative_sims,undefined_sims,still_negative_after_discount,magnitude_never_grows
+raw cosine,0,0,True,True
+mean-centered cosine,46169,491,True,True
+Pearson,44837,11432,True,True

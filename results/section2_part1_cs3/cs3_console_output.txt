@@ -1,0 +1,49 @@
+1000209 ratings loaded
+Split: {'train': 640134, 'validation': 160033, 'test': 200042}
+30 target users
+test pairs: 1091 | validation pairs: 932
+    k  test_MAE  ...  mean_neighbors_used  validation_RMSE
+0   5    0.7121  ...               4.9982           0.9189
+1  10    0.6871  ...               9.9917           0.8783
+2  20    0.6802  ...              19.9523           0.8656
+3  40    0.6840  ...              39.6633           0.8553
+
+[4 rows x 6 columns]
+Users where k=40 is worse than k=5: 8 of 30
+         mae_k5  mae_k40  worse_at_k40  change
+user_id                                       
+510       0.711    0.829          True   0.118
+4700      0.767    0.878          True   0.111
+564       1.031    1.117          True   0.085
+3679      0.810    0.876          True   0.066
+2438      0.879    0.925          True   0.046
+4956      0.756    0.781          True   0.025
+4320      0.428    0.446          True   0.018
+4511      0.600    0.606          True   0.006
+    rank_band  mean_DS  slots
+0    rank 1-5   0.5299   5448
+1   rank 6-20   0.4523  16300
+2  rank 21-40   0.3985  21485
+Predictions that reach a full 40 neighbours: 97.7% (mean available 39.6)
+    k  test_MAE  ...  val_gain_over_prev                       recommended
+0   5    0.7121  ...                 NaN                                  
+1  10    0.6871  ...              0.0406                                  
+2  20    0.6802  ...              0.0127  <-- balance of accuracy and cost
+3  40    0.6840  ...              0.0103                                  
+
+[4 rows x 8 columns]
+Validation-optimal k is 40, but the gain from k=20 to k=40 is only 0.0103 RMSE while the neighbourhood (and cost) doubles.
+Mean-centered similarity of users 88 and 6 on 2 common items:
+  value:   -1.0000  ->  -0.1000   (increased, i.e. closer to 0)
+  |value|: 1.0000  ->  0.1000   (absolute value reduced)
+  rank by value: 5196 -> 4359; rank by magnitude: 9 -> 2409
+6 files saved in AIE425-Assignment-Group1\results\section2_part1_cs3 :
+
+cs3_accuracy_by_k.csv
+cs3_console_output.txt
+cs3_evidence_by_rank.csv
+cs3_per_user_k5_vs_k40.csv
+cs3_recommendation.csv
+q2_8_negative_discount_ranking.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_part1_cs3.zip

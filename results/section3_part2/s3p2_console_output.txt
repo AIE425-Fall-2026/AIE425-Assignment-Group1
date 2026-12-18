@@ -1,0 +1,164 @@
+1000209 ratings loaded
+clustered users: 6040 | K = 10 | target users: 30
+global top-10 neighbours computed for 30 target users
+
+Example - target 88 top-10 global neighbours:
+   target  rank  neighbor  disc_similarity
+0      88     1      2544           0.5060
+1      88     2      2334           0.4926
+2      88     3        62           0.4153
+3      88     4      2376           0.3995
+4      88     5      3032           0.3904
+5      88     6      5838           0.3871
+6      88     7      4510           0.3830
+7      88     8      1884           0.3824
+8      88     9      1465           0.3763
+9      88    10      5848           0.3729
+
+Example - target 88 neighbours with cluster membership:
+   rank  neighbor  disc_similarity  neighbor_cluster  same_cluster
+0     1      2544           0.5060                 9         False
+1     2      2334           0.4926                 0         False
+2     3        62           0.4153                 9         False
+3     4      2376           0.3995                 9         False
+4     5      3032           0.3904                 0         False
+5     6      5838           0.3871                 6         False
+6     7      4510           0.3830                 7         False
+7     8      1884           0.3824                 9         False
+8     9      1465           0.3763                 9         False
+9    10      5848           0.3729                 9         False
+
+Per-user neighbor preservation (NP@10):
+    user  cluster  neighbors_in_cluster  NP@10
+0     88        5                     0    0.0
+1    510        6                     0    0.0
+2    564        1                     0    0.0
+3   1014        8                     0    0.0
+4   1248        4                     0    0.0
+5   3580        1                     0    0.0
+6   4320        3                     0    0.0
+7   4440        1                     0    0.0
+8   5106        6                     0    0.0
+9   5262        2                     0    0.0
+10   323        6                     0    0.0
+11   928        0                     3    0.3
+12  1267        4                     0    0.0
+13  1408        4                     0    0.0
+14  2119        9                     4    0.4
+15  3489        8                     0    0.0
+16  3737        0                     3    0.3
+17  4511        0                     0    0.0
+18  4700        4                     0    0.0
+19  5413        0                     2    0.2
+20   157        9                     2    0.2
+21   999        9                     3    0.3
+22  1141        4                     4    0.4
+23  1586        0                     4    0.4
+24  2051        4                     2    0.2
+25  2258        9                     3    0.3
+26  2438        4                     2    0.2
+27  3679        4                     2    0.2
+28  4956        9                     5    0.5
+29  5620        4                     2    0.2
+
+Average NP@10 across 30 target users = 0.1367
+=> on average only 1.4 of each user's 10 global neighbours lie in their own cluster
+Target users with NP@10 = 0 (no global neighbour in their cluster): 16 of 30
+Best preservation observed: NP@10 = 0.5
+
+Five users with the lowest NP@10 (ties broken by user id):
+   user  cluster  neighbors_in_cluster  NP@10
+0    88        5                     0    0.0
+1   510        6                     0    0.0
+2   564        1                     0    0.0
+3  1014        8                     0    0.0
+4  1248        4                     0    0.0
+
+(16 target users tie at NP@10 = 0.0)
+
+Per-user global vs cluster-restricted error:
+    user  NP@10  global_MAE  cluster_MAE  delta_MAE
+0     88    0.0      0.5827       0.7218     0.1391
+1    510    0.0      0.7091       0.8169     0.1078
+2    564    0.0      1.0865       1.1685     0.0820
+3   1014    0.0      0.8864       1.2343     0.3479
+4   1248    0.0      1.2133       1.3146     0.1013
+5   3580    0.0      0.8085       0.6207    -0.1878
+6   4320    0.0      0.4641       0.5217     0.0575
+7   4440    0.0      0.4779       0.6645     0.1867
+8   5106    0.0      0.4123       0.5326     0.1204
+9   5262    0.0      0.6105       0.7645     0.1541
+10   323    0.0      0.4907       0.6220     0.1313
+11   928    0.3      0.5664       0.5662    -0.0003
+12  1267    0.0      0.9556       0.9717     0.0161
+13  1408    0.0      0.7694       0.7815     0.0121
+14  2119    0.4      0.5600       0.5208    -0.0392
+15  3489    0.0      1.1514       0.9230    -0.2284
+16  3737    0.3      0.5090       0.5389     0.0299
+17  4511    0.0      0.6247       0.6426     0.0178
+18  4700    0.0      0.8132       0.9328     0.1196
+19  5413    0.2      0.5626       0.5674     0.0048
+20   157    0.2      0.5554       0.5349    -0.0206
+21   999    0.3      0.6957       0.7090     0.0133
+22  1141    0.4      0.9105       0.8757    -0.0349
+23  1586    0.4      0.5117       0.5674     0.0557
+24  2051    0.2      0.7064       0.6378    -0.0686
+25  2258    0.3      0.5756       0.5810     0.0054
+26  2438    0.2      0.8687       0.9825     0.1138
+27  3679    0.2      0.8335       0.9070     0.0735
+28  4956    0.5      0.7576       0.7853     0.0277
+29  5620    0.2      0.7891       0.7842    -0.0049
+
+Task 7 - NP@10 vs prediction error:
+                            metric    value
+0         corr(NP@10, cluster_MAE)  -0.3255
+1           corr(NP@10, delta_MAE)  -0.2780
+2      low-NP users (<=0.1): count  16.0000
+3   low-NP users: mean cluster_MAE   0.8271
+4     low-NP users: mean delta_MAE   0.0736
+5     high-NP users (>=0.3): count   8.0000
+6  high-NP users: mean cluster_MAE   0.6430
+7    high-NP users: mean delta_MAE   0.0072
+
+Task 8 - boundary relaxation:
+relaxed top-5 outside    MAE=0.7103 RMSE=0.9122 cov=99.2667%
+relaxed nearest-cluster  MAE=0.7145 RMSE=0.9137 cov=99.6334%
+
+Task 9 - strict vs relaxed clustering:
+                    method     MAE    RMSE  coverage_%  sim_pairs  cross_cluster_pairs
+0                global CF  0.6871  0.8839     99.9083     181170                  NaN
+1           strict cluster  0.7112  0.9174     98.7168      19882                  0.0
+2    relaxed top-5 outside  0.7103  0.9122     99.2667     181170             161288.0
+3  relaxed nearest-cluster  0.7145  0.9137     99.6334      43802              23920.0
+
+Q3.5 - cross-cluster vs same-cluster similarity:
+Target 88 (cluster 5):
+  most similar DIFFERENT-cluster user: 2544 (cluster 9), similarity 0.506
+  most similar SAME-cluster user:      4936 (cluster 5), similarity 0.170
+
+Q3.7 - restoring the top-5 excluded neighbours (per-user MAE vs strict):
+   improved  unchanged  worse  users
+0        16          0     14     30
+
+Q3.8 - average NP@10 vs number of clusters K:
+    K  avg_cluster_size  avg_NP@10
+0   5              1208     0.2700
+1  10               604     0.1367
+2  15               403     0.0833
+3  20               302     0.0433
+4  30               201     0.0267
+5  50               121     0.0233
+
+11 files saved in AIE425-Assignment-Group1\results\section3_part2:
+
+q3_5_cross_cluster_similarity.csv
+q3_7_restoration_effect.csv
+q3_8_np_vs_k.csv
+s3p2_console_output.txt
+s3p2_global_top10_neighbors.csv
+s3p2_lowest_preservation.csv
+s3p2_neighbor_preservation.csv
+s3p2_np_summary.csv
+s3p2_np_vs_error.csv
+s3p2_per_user_errors.csv
+s3p2_strict_vs_relaxed.csv

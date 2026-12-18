@@ -1,0 +1,72 @@
+1000209 ratings loaded
+Split: {'train': 640134, 'validation': 160033, 'test': 200042}
+Items in training: 3706
+Frequent pool (>= 800): 208 items | infrequent pool (30-60): 494 items
+    item       group  ratings
+0     21    frequent     1069
+1    356    frequent     1757
+2    367    frequent      942
+3    597    frequent      815
+4    904    frequent      829
+5   1732    frequent      890
+6   2396    frequent     1885
+7   2455    frequent      851
+8   2968    frequent      810
+9   2985    frequent      979
+10   210  infrequent       35
+11   498  infrequent       38
+12   731  infrequent       41
+13   840  infrequent       41
+14  1447  infrequent       42
+15  2515  infrequent       41
+16  2647  infrequent       42
+17  3103  infrequent       58
+18  3241  infrequent       50
+19  3655  infrequent       39
+
+Item-item similarity build (measured): 3706 items, 4,557,940 unique pairs, 50.554 s
+Candidate item pairs: 58224
+        group  ...  top10_median_common_raters
+0    frequent  ...                       364.5
+1  infrequent  ...                         4.0
+
+[2 rows x 4 columns]
+
+Top-5 neighbours of frequent target 21:
+   target_item  rank  neighbor_item  common_raters  adj_cosine
+0           21     1           1912            310      0.1224
+1           21     2           2391            231      0.0927
+2           21     3           3267            177      0.0920
+3           21     4           1617            517      0.0903
+4           21     5           2289            307      0.0881
+test pairs (30 users): 1091
+item-based predictions done
+       method     MAE    RMSE  coverage_%
+0  item_based  0.6708  0.8555     99.9083
+1  user_based  0.6871  0.8839     99.9083
+Pairs both methods predict: 1090; differ by >= 1.0: 43
+  item-based closer: 23, user-based closer: 20
+     user_id  item_id  rating  item_based  user_based  abs_diff      closer
+746     3679      615       1       1.539       4.008     2.470  item-based
+354     1141     2060       1       1.297       3.194     1.897  item-based
+865     4440     1998       2       3.192       1.475     1.717  user-based
+749     3679      978       1       1.782       3.494     1.712  item-based
+788     3679     2801       1       1.320       2.980     1.659  item-based
+           group  pairs  ...  mean_user_rating_std  mean_item_popularity
+0  differ >= 1.0     43  ...                  1.20                390.53
+1   differ < 1.0   1047  ...                  0.99                684.49
+
+[2 rows x 5 columns]
+9 files saved in AIE425-Assignment-Group1\results\section2_part2_cs1 :
+
+p2cs1_accuracy_compare.csv
+p2cs1_console_output.txt
+p2cs1_difference_factors.csv
+p2cs1_item_build_time.csv
+p2cs1_item_similarities.csv
+p2cs1_large_differences.csv
+p2cs1_predictions_vs_userbased.csv
+p2cs1_target_items.csv
+p2cs1_top10_items.csv
+
+All results also zipped to: AIE425-Assignment-Group1\results\section2_part2_cs1.zip

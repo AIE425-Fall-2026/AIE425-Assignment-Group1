@@ -1,0 +1,4 @@
+case,target,neighbor,common,raw_cosine,jaccard,mean_abs_diff
+"high cosine, lowest Jaccard",2051,3754,2,1.0,0.004524886877828055,0.0
+"high Jaccard, lowest cosine",2258,2744,51,0.7513348049714744,0.14127423822714683,2.411764705882353
+highest Jaccard of all,1408,4569,40,0.9328713358958931,0.29411764705882354,1.075

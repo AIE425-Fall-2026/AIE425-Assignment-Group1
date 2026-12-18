@@ -1,0 +1,2 @@
+target,neighbor,common_items,similarity,DS_beta20,abs_before,abs_after,rank_by_value_before,rank_by_value_after,rank_by_magnitude_before,rank_by_magnitude_after,total_neighbors
+88,6,2,-1.0,-0.1,1.0,0.1,5196,4359,9,2409,5225
